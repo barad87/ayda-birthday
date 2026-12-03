@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تولدت مبارک ایدا 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- بارش ایموجی‌های تولد -->
+    <div id="partyRain"></div>
+
+    <main class="container">
+
+        <section class="main-card">
+
+            <!-- تزئین گوشه‌های کادر -->
+            <span class="corner top-right">🎂</span>
+            <span class="corner top-left">🎉</span>
+            <span class="corner bottom-right">🎈</span>
+            <span class="corner bottom-left">🥳</span>
+
+            <div class="brand">AYDA BIRTHDAY PARTY</div>
+
+            <h1 class="welcome-title">سلام ایدا! 🎀</h1>
+
+            <p class="intro">
+                یه سورپرایز باحال برات آماده کردم!
+            </p>
+
+            <p class="signature">از طرف باراد ✨</p>
+
+            <button id="startBtn" class="main-button">
+                شروع سورپرایز 🎁
+            </button>
+
+            <!-- شمارش معکوس -->
+            <div id="countdown" class="countdown hidden">
+                <p>آماده‌ای؟</p>
+                <span id="countNumber">10</span>
+            </div>
+
+            <!-- جشن تولد -->
+            <div id="celebration" class="hidden">
+
+                <h2 class="birthday-title">
+                    تولدت مبارک ایدا! 🎉
+                </h2>
+
+                <div class="cake-area">
+                    <div class="cake">🎂</div>
+                </div>
+
+                <p class="birthday-text">
+                    امیدوارم همیشه شاد باشی،
+                    موفق بشی و کلی اتفاق خوب برات بیفته! 🌸
+                </p>
+
+                <div id="fireworks"></div>
+
+                <button id="letterBtn" class="main-button hidden">
+                    نامه از طرف باراد 💌
+                </button>
+
+                <!-- پاکت نامه -->
+                <div id="envelope" class="envelope hidden">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-paper">
+                        <h3>سلام ایدا! 💗</h3>
+
+                        <p>
+                            تولدت مبارک! 🎂
+                            امیدوارم سال جدید زندگیت
+                            پر از خنده، موفقیت و اتفاق‌های قشنگ باشه.
+                            همیشه خوشحال و سلامت باشی
+                            و به تمام آرزوهات برسی.
+                            کلی خاطره خوب برات آرزو می‌کنم! 🎉
+                        </p>
+
+                        <div class="letter-sign">
+                            از طرف باراد 🌷
+                        </div>
+                    </div>
+
+                    <div class="envelope-front"></div>
+                    <div class="envelope-flap"></div>
+
+                </div>
+
+                <p id="afterLetter" class="after-letter hidden">
+                    امیدوارم از این خوشت اومده باشه! 😊
+                </p>
+
+                <button id="infoBtn" class="main-button hidden">
+                    اطلاعات پروژه 🎮
+                </button>
+
+                <div id="infoBox" class="info-box hidden">
+                    <h3>چندتا اطلاعات درباره این سایت! 💻</h3>
+
+                    <p>
+                        برای ساختنش کلی وقت و حوصله گذاشتم
+                        و از سه زبان و فناوری مختلف استفاده کردم:
+                    </p>
+
+                    <p class="tech-list">
+                        HTML 🧱<br>
+                        CSS 🎨<br>
+                        JavaScript ⚡
+                    </p>
+
+                    <p>این سورپرایز مخصوص تولد تو ساخته شده! 🎂</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- گیم مود -->
+        <section class="game-card">
+
+            <h2>🎮 گیم مود: شکار ستاره‌ها</h2>
+
+            <p>
+                ۱۵ ثانیه وقت داری تا ستاره‌ها رو جمع کنی!
+            </p>
+
+            <div class="game-info">
+                <span>امتیاز: <b id="score">0</b></span>
+                <span>زمان: <b id="time">15</b></span>
+            </div>
+
+            <div id="gameArea" class="game-area">
+
+                <p id="gameMessage">
+                    آماده‌ای رکورد بزنی؟ ⭐
+                </p>
+
+                <button id="starTarget" class="star-target hidden">
+                    ⭐
+                </button>
+
+            </div>
+
+            <button id="gameStart" class="main-button">
+                شروع بازی 🚀
+            </button>
+
+            <p id="gameResult" class="game-result"></p>
+
+        </section>
+
+        <footer>
+            ساخته شده با ❤️ توسط باراد
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
